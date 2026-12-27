@@ -2,6 +2,8 @@
 
 Industrial visual defect detection that learns from **good products only**. A PatchCore-style pipeline in PyTorch with a frozen Wide ResNet-50-2 backbone and a retro Gradio demo.
 
+![Demo](demo.png)
+
 **Live demo:** https://huggingface.co/spaces/safeerai/anomaly-detection · **Blog:** In progress
 
 ## The problem
