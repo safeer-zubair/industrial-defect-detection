@@ -4,7 +4,7 @@ Industrial visual defect detection that learns from **good products only**. A Pa
 
 ![Demo](demo.png)
 
-**Live demo:** https://huggingface.co/spaces/safeerai/anomaly-detection · **Blog:** In progress
+**Live demo:** https://huggingface.co/spaces/safeerai/anomaly-detection · **Blog:** https://safeer-zubair.github.io/industrial-defect-detection/industrial-visual-defect-detection.html
 
 ## The problem
 Factories see thousands of good parts and very few defective ones, and the next defect may be one nobody has seen. So instead of teaching a classifier what defects look like, this model learns what *normal* looks like and flags anything unusual.
@@ -25,14 +25,14 @@ The threshold is the 99th percentile of scores from held-out good images. Image 
 |---|---|---|---|---|---|---|
 | Greedy 10% | 1.000 | 0.986 | 0.938 | 1 | 0 | 25.2 |
 | **Greedy 1%** | **1.000** | **0.986** | **0.939** | **0** | **0** | **15.3** |
-| Random 1% (3 seeds) | 0.996–1.000 | 0.986 | 0.941–0.944 | 0–1 | 1–3 | 15.2–18.4 |
+| Random 1% (3 seeds) | 0.996-1.000 | 0.986 | 0.941-0.944 | 0-1 | 1-3 | 15.2-18.4 |
 
 ### Screw (greedy 1%)
 | Scoring | Image AUROC | Pixel AUROC | PRO | False alarms | Missed |
 |---|---|---|---|---|---|
 | Whole image | 0.958 | 0.974 | 0.885 | 0 | 82 |
 | Foreground only\* | **0.966** | **0.976** | **0.926** | 2 | **31** |
-| Random 1%, whole image (3 seeds) | 0.515–0.568 | 0.963–0.968 | 0.849–0.864 | 0–3 | 101–112 |
+| Random 1%, whole image (3 seeds) | 0.515-0.568 | 0.963-0.968 | 0.849-0.864 | 0-3 | 101-112 |
 
 \*Added **after** seeing test results, so it still needs checking on fresh data.
 
